@@ -1,0 +1,5 @@
+CreateWalletTests:
+  - createWallet:
+ImportWalletTests:
+  - importWallet:
+      secretPhrase: "cheese release street clown glad announce spread nut logic useful token vehicle"

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Smoke Test Suite">
+    <test name="Smoke Tests">
+        <parameter name="platform" value="Android" />
+        <parameter name="device" value="emulator-5554" />
+        <parameter name="defaultTimeout" value="2"/>
+        <groups>
+            <run>
+                <include name="Smoke"/>
+            </run>
+        </groups>
+       <classes>
+           <class name="Tests.LoginTests"/>
+       </classes>
+    </test>
+</suite>
