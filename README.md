@@ -1,6 +1,6 @@
 # Project Setup and Test Execution Guide
 
-## This guide explains how to set up your local environment and Docker container to run Appium tests for the Android app using Maven.
+## This guide explains how to set up your local environment and Docker container to run Appium tests for the Android app using Maven
 
 ### Prerequisites
 * Java 17+ installed on your machine
