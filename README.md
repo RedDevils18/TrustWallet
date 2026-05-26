@@ -3,7 +3,7 @@
 ## This guide explains how to set up your local environment and Docker container to run Appium tests for the Android app using Maven
 
 ### Prerequisites
-* Java 17+ installed on your machine
+* Java 17+ installed on your machine.
 * Maven installed locally (for building/testing locally)
 * Android SDK with emulator. Device name = emulator-5554
 * Appium running
